@@ -1,0 +1,6 @@
+{
+  "name": "NUMBRD Payment Bridge",
+  "description": "Private single-owner payment notification verification bridge connecting Gmail to the NUMBRD clothing website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
